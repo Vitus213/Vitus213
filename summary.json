@@ -1,0 +1,64 @@
+{
+  "d7": {
+    "claude": {
+      "tokens": 0,
+      "cost": 0.0,
+      "unpriced_tokens": 0,
+      "active_seconds": 0.0
+    },
+    "codex": {
+      "tokens": 0,
+      "cost": 0.0,
+      "unpriced_tokens": 0,
+      "active_seconds": 0.0
+    },
+    "omp": {
+      "tokens": 5877652689,
+      "cost": 410.785985,
+      "unpriced_tokens": 4232986153,
+      "active_seconds": 290857.4
+    }
+  },
+  "d30": {
+    "claude": {
+      "tokens": 0,
+      "cost": 0.0,
+      "unpriced_tokens": 0,
+      "active_seconds": 0.0
+    },
+    "codex": {
+      "tokens": 0,
+      "cost": 0.0,
+      "unpriced_tokens": 0,
+      "active_seconds": 33.9
+    },
+    "omp": {
+      "tokens": 19785003050,
+      "cost": 2987.829719,
+      "unpriced_tokens": 9225416791,
+      "active_seconds": 1187443.4000000004
+    }
+  },
+  "all": {
+    "claude": {
+      "tokens": 1716587748,
+      "cost": 812.7771359999999,
+      "unpriced_tokens": 0,
+      "active_seconds": 159889.40000000002
+    },
+    "codex": {
+      "tokens": 474089034,
+      "cost": 419.684131,
+      "unpriced_tokens": 0,
+      "active_seconds": 138536.69999999995
+    },
+    "omp": {
+      "tokens": 33972034428,
+      "cost": 7646.040869999997,
+      "unpriced_tokens": 9575277889,
+      "active_seconds": 2353320.599999998
+    }
+  },
+  "since": "2026-05-13",
+  "updated": "2026-12-07 00:05 CST"
+}
