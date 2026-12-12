@@ -1,0 +1,755 @@
+{
+  "version": 1,
+  "days": {
+    "2026-10-27": {
+      "omp": {
+        "input": 553899,
+        "output": 155772,
+        "cache_read": 15930432,
+        "cache_write": 0,
+        "tokens": 16640103,
+        "cost": 0.638884,
+        "unpriced_tokens": 0,
+        "models": {
+          "glm-5.3-flash": 16640103
+        },
+        "active_seconds": 9245.4
+      }
+    },
+    "2026-10-28": {
+      "omp": {
+        "input": 11739471,
+        "output": 684154,
+        "cache_read": 157999244,
+        "cache_write": 0,
+        "tokens": 170422869,
+        "cost": 25.537665,
+        "unpriced_tokens": 0,
+        "models": {
+          "deepseek-v4.1-flash": 86531259,
+          "gpt-6.1-sol": 64346616,
+          "glm-5.3-flash": 19544994
+        },
+        "active_seconds": 20199.8
+      }
+    },
+    "2026-10-29": {
+      "omp": {
+        "input": 18303545,
+        "output": 1709951,
+        "cache_read": 337487868,
+        "cache_write": 0,
+        "tokens": 357501364,
+        "cost": 89.84854,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/gpt-6.1-sol": 252083960,
+          "auto/glm-5.3-flash": 29463026,
+          "gpt-6.1-sol": 19113572,
+          "deepseek-v4.1-flash": 45677275,
+          "glm-5.3-flash": 11163531
+        },
+        "active_seconds": 47978.8
+      }
+    },
+    "2026-10-30": {
+      "omp": {
+        "input": 8562959,
+        "output": 1389869,
+        "cache_read": 408975680,
+        "cache_write": 0,
+        "tokens": 418928508,
+        "cost": 27.995051,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/gpt-6.1-sol": 84946112,
+          "glm-5.3-flash": 9034602,
+          "newapi/deepseek-v4.1-flash": 22199168,
+          "auto/glm-5.3-flash": 95268518,
+          "group/deepseek-v4-flash": 141302508,
+          "deepseek/deepseek-flash": 66177600
+        },
+        "active_seconds": 33886.8
+      }
+    },
+    "2026-10-31": {
+      "omp": {
+        "input": 26198,
+        "output": 27118,
+        "cache_read": 13995520,
+        "cache_write": 0,
+        "tokens": 14048836,
+        "cost": 0.124374,
+        "unpriced_tokens": 0,
+        "models": {
+          "group/deepseek-v4-flash": 14048836
+        },
+        "active_seconds": 999.1
+      }
+    },
+    "2026-11-02": {
+      "omp": {
+        "input": 4703437,
+        "output": 1635891,
+        "cache_read": 646779968,
+        "cache_write": 0,
+        "tokens": 653119296,
+        "cost": 12.522622,
+        "unpriced_tokens": 0,
+        "models": {
+          "group/deepseek-v4-flash": 523570554,
+          "auto/gpt-6.1-sol": 9856823,
+          "newapi/deepseek-v4.1-flash": 2336004,
+          "auto/glm-5.3-flash": 117355915
+        },
+        "active_seconds": 29391.7
+      }
+    },
+    "2026-11-03": {
+      "omp": {
+        "input": 54700798,
+        "output": 2551132,
+        "cache_read": 729681739,
+        "cache_write": 0,
+        "tokens": 786933669,
+        "cost": 174.449017,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/gpt-6.1-sol": 351978734,
+          "group/deepseek-v4-flash": 428572090,
+          "auto/glm-5.3-flash": 6382845
+        },
+        "active_seconds": 26693.2
+      }
+    },
+    "2026-11-04": {
+      "omp": {
+        "input": 19438856,
+        "output": 3486124,
+        "cache_read": 628208962,
+        "cache_write": 0,
+        "tokens": 651133942,
+        "cost": 95.751063,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/gpt-6.1-sol": 244450467,
+          "group/deepseek-v4-flash": 406683475
+        },
+        "active_seconds": 32711.7
+      }
+    },
+    "2026-11-05": {
+      "omp": {
+        "input": 156253,
+        "output": 79608,
+        "cache_read": 14507264,
+        "cache_write": 0,
+        "tokens": 14743125,
+        "cost": 0.229449,
+        "unpriced_tokens": 0,
+        "models": {
+          "group/deepseek-v4-flash": 14743125
+        },
+        "active_seconds": 1845.9
+      }
+    },
+    "2026-11-06": {
+      "omp": {
+        "input": 1699420,
+        "output": 372573,
+        "cache_read": 123078784,
+        "cache_write": 0,
+        "tokens": 125150777,
+        "cost": 8.477593,
+        "unpriced_tokens": 0,
+        "models": {
+          "group/deepseek-v4-flash": 103440641,
+          "auto/gpt-6.1-sol": 21710136
+        },
+        "active_seconds": 12245.0
+      }
+    },
+    "2026-11-13": {
+      "omp": {
+        "input": 986906,
+        "output": 172363,
+        "cache_read": 23391616,
+        "cache_write": 0,
+        "tokens": 24550885,
+        "cost": 7.651394,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/gpt-6.1-sol": 24550885
+        },
+        "active_seconds": 5623.2
+      }
+    },
+    "2026-11-14": {
+      "omp": {
+        "input": 4896297,
+        "output": 425387,
+        "cache_read": 118405632,
+        "cache_write": 0,
+        "tokens": 123727316,
+        "cost": 33.221788,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/gpt-6.1-sol": 123727316
+        },
+        "active_seconds": 21410.1
+      }
+    },
+    "2026-11-15": {
+      "omp": {
+        "input": 4101022,
+        "output": 286115,
+        "cache_read": 150942592,
+        "cache_write": 0,
+        "tokens": 155329729,
+        "cost": 37.009057,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/gpt-6.1-sol": 155329729
+        },
+        "active_seconds": 15362.9
+      }
+    },
+    "2026-11-16": {
+      "omp": {
+        "input": 16279718,
+        "output": 2020807,
+        "cache_read": 747294592,
+        "cache_write": 0,
+        "tokens": 765595117,
+        "cost": 70.79156,
+        "unpriced_tokens": 0,
+        "models": {
+          "codex/gpt-6.1-sol": 95185362,
+          "glm-5.3-flash": 595382334,
+          "auto/gpt-6.1-sol": 75027421
+        },
+        "active_seconds": 45574.1
+      }
+    },
+    "2026-11-17": {
+      "omp": {
+        "input": 39469206,
+        "output": 3565965,
+        "cache_read": 1161294784,
+        "cache_write": 0,
+        "tokens": 1204329955,
+        "cost": 184.130134,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/gpt-6.1-sol": 435097893,
+          "glm-5.3-flash": 755005546,
+          "gpt-5.6-sol": 14226516
+        },
+        "active_seconds": 65449.9
+      },
+      "codex": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "tokens": 0,
+        "cost": 0.0,
+        "unpriced_tokens": 0,
+        "models": {},
+        "active_seconds": 33.9
+      }
+    },
+    "2026-11-18": {
+      "omp": {
+        "input": 31169485,
+        "output": 5019290,
+        "cache_read": 1177099968,
+        "cache_write": 0,
+        "tokens": 1213288743,
+        "cost": 138.789325,
+        "unpriced_tokens": 0,
+        "models": {
+          "glm-5.3-flash": 401650433,
+          "auto/glm-5.3-flash": 308761172,
+          "auto/gpt-6.1-sol": 494120,
+          "codex/gpt-6.1-sol": 488642174,
+          "deepseek-v4.1-flash": 13740844
+        },
+        "active_seconds": 64228.8
+      }
+    },
+    "2026-11-19": {
+      "omp": {
+        "input": 18852940,
+        "output": 2454211,
+        "cache_read": 619418688,
+        "cache_write": 0,
+        "tokens": 640725839,
+        "cost": 165.303501,
+        "unpriced_tokens": 0,
+        "models": {
+          "codex/gpt-6.2-sol": 293631270,
+          "codex/gpt-6.1-sol": 308708519,
+          "glm-5.3-flash": 36008347,
+          "auto/glm-5.3-flash": 2377703
+        },
+        "active_seconds": 51405.9
+      }
+    },
+    "2026-11-20": {
+      "omp": {
+        "input": 3672257,
+        "output": 390730,
+        "cache_read": 57554176,
+        "cache_write": 0,
+        "tokens": 61617163,
+        "cost": 21.266667,
+        "unpriced_tokens": 0,
+        "models": {
+          "codex/gpt-6.2-sol": 51913799,
+          "codex/gpt-6.1-sol": 9703364
+        },
+        "active_seconds": 13837.6
+      }
+    },
+    "2026-11-21": {
+      "omp": {
+        "input": 719528,
+        "output": 152954,
+        "cache_read": 16463232,
+        "cache_write": 0,
+        "tokens": 17335714,
+        "cost": 4.737118,
+        "unpriced_tokens": 0,
+        "models": {
+          "codex/gpt-6.2-sol": 15645554,
+          "codex/gpt-6.1-sol": 1690160
+        },
+        "active_seconds": 4384.4
+      }
+    },
+    "2026-11-22": {
+      "omp": {
+        "input": 11139492,
+        "output": 1250348,
+        "cache_read": 221820672,
+        "cache_write": 0,
+        "tokens": 234210512,
+        "cost": 80.975522,
+        "unpriced_tokens": 0,
+        "models": {
+          "codex/gpt-6.2-sol": 214806172,
+          "codex/gpt-6.1-sol": 19404340
+        },
+        "active_seconds": 27863.3
+      }
+    },
+    "2026-11-23": {
+      "omp": {
+        "input": 23587280,
+        "output": 3531510,
+        "cache_read": 558088832,
+        "cache_write": 0,
+        "tokens": 585207622,
+        "cost": 193.701703,
+        "unpriced_tokens": 0,
+        "models": {
+          "codex/gpt-6.2-sol": 337099364,
+          "glm/glm-5.4": 229901853,
+          "codex/gpt-6.1-sol": 18206405
+        },
+        "active_seconds": 55756.5
+      }
+    },
+    "2026-11-24": {
+      "omp": {
+        "input": 50147581,
+        "output": 4483337,
+        "cache_read": 1049855040,
+        "cache_write": 0,
+        "tokens": 1104485958,
+        "cost": 358.008286,
+        "unpriced_tokens": 0,
+        "models": {
+          "codex/gpt-6.2-sol": 391678219,
+          "glm/glm-5.4": 261341724,
+          "auto/glm-5.4": 450867380,
+          "glm-5.3-flash": 598635
+        },
+        "active_seconds": 53293.3
+      }
+    },
+    "2026-11-25": {
+      "omp": {
+        "input": 54345599,
+        "output": 10368920,
+        "cache_read": 1807096064,
+        "cache_write": 0,
+        "tokens": 1871810583,
+        "cost": 806.419736,
+        "unpriced_tokens": 0,
+        "models": {
+          "codex/gpt-6.2-astra": 310114865,
+          "codex/gpt-6.2-sol": 340867900,
+          "auto/gpt-6.2-astra": 272254,
+          "auto/glm-5.4": 1208840561,
+          "glm/glm-5.4": 11715003
+        },
+        "active_seconds": 77324.8
+      }
+    },
+    "2026-11-26": {
+      "omp": {
+        "input": 39654742,
+        "output": 9474915,
+        "cache_read": 1850731584,
+        "cache_write": 0,
+        "tokens": 1899861241,
+        "cost": 730.689576,
+        "unpriced_tokens": 0,
+        "models": {
+          "codex/gpt-6.2-astra": 313648071,
+          "auto/glm-5.4": 1412268351,
+          "codex/gpt-6.1-sol": 53452021,
+          "codex/gpt-6.2-sol": 115273909,
+          "glm/glm-5.4": 5218889
+        },
+        "active_seconds": 69124.6
+      }
+    },
+    "2026-11-27": {
+      "omp": {
+        "input": 20044123,
+        "output": 4667346,
+        "cache_read": 1010543040,
+        "cache_write": 0,
+        "tokens": 1035254509,
+        "cost": 340.23216,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/glm-5.4": 897353031,
+          "codex/gpt-6.1-sol": 44097861,
+          "gemini-2/gemini-4-neon": 2651731,
+          "codex/gpt-6.2-astra": 27449043,
+          "codex/gpt-6.2-sol": 63175687,
+          "auto/deepseek-v4-pro": 527156
+        },
+        "active_seconds": 38052.1
+      }
+    },
+    "2026-11-28": {
+      "omp": {
+        "input": 4026776,
+        "output": 183046,
+        "cache_read": 18879360,
+        "cache_write": 0,
+        "tokens": 23089182,
+        "cost": 17.027996,
+        "unpriced_tokens": 0,
+        "models": {
+          "gemini-2/gemini-4-neon": 3069944,
+          "auto/glm-5.4": 16634595,
+          "codex/gpt-6.1-sol": 3384643
+        },
+        "active_seconds": 22260.4
+      }
+    },
+    "2026-11-29": {
+      "omp": {
+        "input": 3269915,
+        "output": 199058,
+        "cache_read": 10472896,
+        "cache_write": 0,
+        "tokens": 13941869,
+        "cost": 12.742079,
+        "unpriced_tokens": 0,
+        "models": {
+          "gemini-2/gemini-4-neon": 2208931,
+          "auto/glm-5.4": 8176579,
+          "codex/gpt-6.1-sol": 3556359
+        },
+        "active_seconds": 10545.1
+      }
+    },
+    "2026-11-30": {
+      "omp": {
+        "input": 13934934,
+        "output": 1015431,
+        "cache_read": 229568896,
+        "cache_write": 0,
+        "tokens": 244519261,
+        "cost": 100.141504,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/glm-5.4": 235293698,
+          "gemini-2/gemini-4-neon": 9225563
+        },
+        "active_seconds": 33468.9
+      }
+    },
+    "2026-12-01": {
+      "omp": {
+        "input": 21222157,
+        "output": 2376779,
+        "cache_read": 357281536,
+        "cache_write": 0,
+        "tokens": 380880472,
+        "cost": 136.899342,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/glm-5.4": 366152542,
+          "gpt-5.6-luna": 29334,
+          "gemini-2/gemini-4-neon": 2294944,
+          "codex/gpt-6.1-sol": 10565753,
+          "glm/glm-5.4": 1837899
+        },
+        "active_seconds": 45605.9
+      }
+    },
+    "2026-12-02": {
+      "omp": {
+        "input": 34568740,
+        "output": 5972156,
+        "cache_read": 1471150592,
+        "cache_write": 0,
+        "tokens": 1511691488,
+        "cost": 437.444857,
+        "unpriced_tokens": 0,
+        "models": {
+          "gemini-2/gemini-4-neon": 363565,
+          "auto/glm-5.4": 1282923219,
+          "codex/gpt-6.1-sol": 228404704
+        },
+        "active_seconds": 57243.8
+      }
+    },
+    "2026-12-03": {
+      "omp": {
+        "input": 22569920,
+        "output": 2843760,
+        "cache_read": 786194944,
+        "cache_write": 0,
+        "tokens": 811608624,
+        "cost": 218.809728,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/glm-5.4": 501454925,
+          "codex/gpt-6.1-sol": 310153699
+        },
+        "active_seconds": 42998.0
+      }
+    },
+    "2026-12-04": {
+      "omp": {
+        "input": 38003629,
+        "output": 4931377,
+        "cache_read": 1282841728,
+        "cache_write": 0,
+        "tokens": 1325776734,
+        "cost": 360.534126,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/glm-5.4": 807526956,
+          "codex/gpt-6.1-sol": 514842606,
+          "gemini-2/gemini-4-neon": 3407172
+        },
+        "active_seconds": 41386.2
+      }
+    },
+    "2026-12-05": {
+      "omp": {
+        "input": 32724208,
+        "output": 2837849,
+        "cache_read": 985024256,
+        "cache_write": 0,
+        "tokens": 1020586313,
+        "cost": 265.772945,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/glm-5.4": 580400698,
+          "codex/gpt-6.1-sol": 439416071,
+          "gemini-2/gemini-4-neon": 769544
+        },
+        "active_seconds": 34993.9
+      }
+    },
+    "2026-12-06": {
+      "omp": {
+        "input": 6078623,
+        "output": 935388,
+        "cache_read": 200849600,
+        "cache_write": 0,
+        "tokens": 207863611,
+        "cost": 55.37348,
+        "unpriced_tokens": 0,
+        "models": {
+          "codex/gpt-6.1-sol": 79738606,
+          "auto/glm-5.4": 128125005
+        },
+        "active_seconds": 17805.3
+      }
+    },
+    "2026-12-07": {
+      "omp": {
+        "input": 41520437,
+        "output": 2879850,
+        "cache_read": 725324288,
+        "cache_write": 0,
+        "tokens": 769724575,
+        "cost": 250.121974,
+        "unpriced_tokens": 0,
+        "models": {
+          "gemini-2/gemini-4-neon": 16518247,
+          "auto/glm-5.4": 400779273,
+          "codex/gpt-6.1-sol": 352427055
+        },
+        "active_seconds": 40947.5
+      }
+    },
+    "2026-12-08": {
+      "omp": {
+        "input": 25875118,
+        "output": 3132541,
+        "cache_read": 512825024,
+        "cache_write": 0,
+        "tokens": 541832683,
+        "cost": 201.525977,
+        "unpriced_tokens": 0,
+        "models": {
+          "gemini-2/gemini-4-neon": 14117060,
+          "auto/glm-5.4": 449197570,
+          "codex/gpt-6.1-sol": 78518053
+        },
+        "active_seconds": 43184.6
+      }
+    },
+    "2026-12-09": {
+      "omp": {
+        "input": 54623599,
+        "output": 7418150,
+        "cache_read": 1563828480,
+        "cache_write": 0,
+        "tokens": 1625870229,
+        "cost": 454.390943,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/glm-5.4": 993741739,
+          "codex/gpt-6.1-sol": 632128490
+        },
+        "active_seconds": 52680.7
+      }
+    },
+    "2026-12-10": {
+      "omp": {
+        "input": 73688776,
+        "output": 5217795,
+        "cache_read": 1729663889,
+        "cache_write": 0,
+        "tokens": 1808570460,
+        "cost": 506.386355,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/gpt-6.2-sol": 1001026076,
+          "auto/glm-5.4": 722480163,
+          "gemini-2/gemini-4-neon": 51498202,
+          "codex/gpt-6.1-sol": 33566019
+        },
+        "active_seconds": 49802.3
+      }
+    },
+    "2026-12-11": {
+      "omp": {
+        "input": 100978795,
+        "output": 6067032,
+        "cache_read": 2478587248,
+        "cache_write": 0,
+        "tokens": 2585633075,
+        "cost": 767.216656,
+        "unpriced_tokens": 0,
+        "models": {
+          "auto/glm-5.4": 1065534906,
+          "auto/gpt-6.2-sol": 1485125126,
+          "gemini-2/gemini-4-neon": 32370625,
+          "gemini-4-neon": 2602418
+        },
+        "active_seconds": 69109.0
+      }
+    },
+    "2026-12-12": {
+      "omp": {
+        "input": 26815367,
+        "output": 2998346,
+        "cache_read": 558195767,
+        "cache_write": 0,
+        "tokens": 588009480,
+        "cost": 242.117206,
+        "unpriced_tokens": 0,
+        "models": {
+          "gemini-4-neon": 293239,
+          "auto/glm-5.4": 198517649,
+          "agy-cli/gemini-4-carbon": 150331632,
+          "codex/gpt-6.3-astra": 84641218,
+          "glm-5.4": 38425412,
+          "auto/gpt-6.2-sol": 115666521,
+          "agy-cli/gemini-4-neon": 133809
+        },
+        "active_seconds": 34229.5
+      },
+      "codex": {
+        "input": 13013,
+        "output": 378,
+        "cache_read": 62720,
+        "cache_write": 0,
+        "tokens": 76111,
+        "cost": 0.018039,
+        "unpriced_tokens": 0,
+        "models": {
+          "gpt-6.1-terra": 76111
+        },
+        "active_seconds": 60.3
+      }
+    },
+    "2026-12-13": {
+      "omp": {
+        "input": 1772535,
+        "output": 452359,
+        "cache_read": 76792192,
+        "cache_write": 0,
+        "tokens": 79017086,
+        "cost": 43.943027,
+        "unpriced_tokens": 0,
+        "models": {
+          "codex/gpt-6.3-astra": 70146785,
+          "auto/glm-5.4": 8870301
+        },
+        "active_seconds": 12810.8
+      }
+    }
+  },
+  "omp_pricing": {
+    "glm-5.3-flash": "zai/glm-5.3-flash",
+    "codex/gpt-6.2-sol": "gpt-6.2-sol",
+    "gemini-2/gemini-4-neon": "gemini/gemini-4-neon",
+    "auto/gpt-6.1-sol": "gpt-6.1-sol",
+    "auto/gpt-6.2-sol": "gpt-6.2-sol",
+    "auto/glm-5.4": "zai/glm-5.4",
+    "group/deepseek-v4-flash": "deepseek-v4-flash",
+    "codex/gpt-6.1-sol": "gpt-6.1-sol",
+    "gpt-5.6-luna": "gpt-5.6-luna",
+    "glm/glm-5.4": "zai/glm-5.4",
+    "codex/gpt-6.2-astra": "gpt-6.2-astra",
+    "auto/glm-5.3-flash": "zai/glm-5.3-flash",
+    "newapi/deepseek-v4.1-flash": "dashscope/deepseek-v4.1-flash",
+    "auto/gpt-6.2-astra": "gpt-6.2-astra",
+    "gpt-6.1-sol": "gpt-6.1-sol",
+    "deepseek-v4.1-flash": "dashscope/deepseek-v4.1-flash",
+    "deepseek/deepseek-flash": "deepseek-flash",
+    "gpt-5.6-sol": "gpt-5.6-sol",
+    "gemini-4-neon": "gemini/gemini-4-neon",
+    "agy-cli/gemini-4-carbon": "gemini/gemini-4-carbon",
+    "codex/gpt-6.3-astra": "gpt-6.3-astra",
+    "glm-5.4": "zai/glm-5.4",
+    "agy-cli/gemini-4-neon": "gemini/gemini-4-neon",
+    "auto/deepseek-v4-pro": "deepseek-v4-pro"
+  }
+}
